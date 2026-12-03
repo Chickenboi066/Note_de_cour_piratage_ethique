@@ -75,3 +75,26 @@ Plan volontairement progressif : vise des séances concentrées et des rappels a
 ## Sources et limites
 
 Les fiches sont fondées sur les 10 PDF présents dans `Note_pdf/`. Le laboratoire est une solution pédagogique; ses adresses IP sont des exemples et peuvent varier. Les documents ne couvrent pas nécessairement toute la matière vue oralement en classe, les exercices ou les évaluations distinctes. Ajoute les TD et travaux d'équipe dans des fiches séparées lorsqu'ils seront disponibles.
+
+## Portail Web de référence
+
+Le dépôt contient aussi un portail Web statique :
+
+- **Fichier d'accueil :** [index.html](index.html)
+- **Parcours guidés :** 5 démarches construites à partir des fiches du cours.
+- **Recherche :** recherche plein texte dans les 10 fiches Markdown.
+- **Commandes rapides :** commandes Nmap, Searchsploit, Metasploit, John et filtres Wireshark présents dans les documents.
+
+### Activer l'hébergement GitHub Pages
+
+Le workflow `.github/workflows/pages.yml` déploie automatiquement le site après un changement sur `main`. Pour activer le premier déploiement :
+
+1. Ouvrir **Settings → Pages** dans le dépôt GitHub.
+2. Dans **Build and deployment**, choisir **GitHub Actions** comme source.
+3. Aller dans **Actions** et vérifier l'exécution du workflow **Deploy static portal to GitHub Pages**.
+
+Une fois le déploiement terminé, le site sera disponible à l'adresse :
+
+`https://chickenboi066.github.io/Note_de_cour_piratage_ethique/`
+
+Le portail charge directement les fiches Markdown du dépôt. Les documents PDF originaux restent accessibles dans `Note_pdf/`.
