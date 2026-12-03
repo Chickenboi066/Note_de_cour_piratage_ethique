@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="Portail personnel de référence — piratage éthique, réseaux et sécurité informatique.">
+  <title>Cyber Reference — Documentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/" aria-label="Accueil Cyber Reference">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>CYBER<span>REFERENCE</span></strong><small>DOCUMENTATION TECHNIQUE</small></span>
+      </a>
+      <div class="side-label">ESPACE DE TRAVAIL</div>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#/" class="nav-link active" data-view="home"><span class="nav-icon">⌂</span>Vue d'ensemble</a>
+        <a href="#/roadmaps" class="nav-link" data-view="roadmaps"><span class="nav-icon">⌁</span>Parcours guidés</a>
+        <a href="#/commands" class="nav-link" data-view="commands"><span class="nav-icon">&gt;_</span>Commandes rapides</a>
+      </nav>
+      <div class="side-divider"></div>
+      <div class="side-label">BASE DE CONNAISSANCES <span id="doc-count">10</span></div>
+      <nav class="doc-nav" id="doc-nav" aria-label="Fiches de cours"></nav>
+      <div class="sidebar-bottom">
+        <div class="status-line"><span class="status-dot"></span><span>Bibliothèque locale</span><span class="status-ready">PRÊTE</span></div>
+        <a href="https://github.com/Chickenboi066/Note_de_cour_piratage_ethique" target="_blank" rel="noreferrer" class="repo-link">Dépôt des sources <span>↗</span></a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Ouvrir la navigation">☰</button>
+        <div class="breadcrumbs"><span>CYBER REFERENCE</span><i>/</i><strong id="breadcrumb-current">Vue d'ensemble</strong></div>
+        <div class="top-actions">
+          <span class="exam-chip"><span></span> MODE RÉVISION</span>
+          <button class="icon-button" id="theme-toggle" title="Basculer le contraste" aria-label="Basculer le contraste">◐</button>
+        </div>
+      </header>
+
+      <section class="search-band">
+        <div class="search-wrap">
+          <span class="search-symbol">⌕</span>
+          <input id="global-search" type="search" placeholder="Rechercher une notion, une commande, un protocole..." autocomplete="off" aria-label="Recherche dans les fiches">
+          <kbd>CTRL K</kbd>
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+        <div class="search-hint">RECHERCHE DANS LES FICHES DE COURS <span>·</span> 10 DOCUMENTS INDEXÉS</div>
+      </section>
+
+      <div class="content-wrap" id="content">
+        <div class="loading-state"><span class="loader"></span>Chargement de la documentation…</div>
+      </div>
+
+      <footer class="footer">
+        <span>CYBER REFERENCE <b>·</b> PORTAIL PERSONNEL</span>
+        <span>Sources : documents du cours et laboratoire <b>·</b> <a href="https://github.com/Chickenboi066/Note_de_cour_piratage_ethique" target="_blank" rel="noreferrer">Voir le dépôt ↗</a></span>
+      </footer>
+    </main>
+  </div>
+  <div class="mobile-backdrop" id="mobile-backdrop"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
